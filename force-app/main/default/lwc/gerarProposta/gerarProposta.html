@@ -1,0 +1,28 @@
+<template>
+    <lightning-card title="Gerar proposta com IA" icon-name="standard:quotes">
+        <div class="slds-p-horizontal_medium">
+            <lightning-textarea label="Pedido do cliente" value={pedido} max-length="1000"
+                placeholder="100 canecas com 15% de desconto" onchange={mudar}></lightning-textarea>
+            <lightning-button class="propor slds-m-top_small" variant="brand" label="Propor"
+                onclick={propor} disabled={ocupado}></lightning-button>
+
+            <template lwc:if={ocupado}><lightning-spinner alternative-text="Carregando"></lightning-spinner></template>
+            <template lwc:if={mensagem}><p class="mensagem slds-m-top_small" role="alert">{mensagem}</p></template>
+
+            <template lwc:if={proposta}>
+                <div class="resumo slds-box slds-m-top_small">
+                    <template for:each={proposta.itens} for:item="i">
+                        <p key={i.codigo}>{i.quantidade}x {i.nome}: R$ {i.subtotal}</p>
+                    </template>
+                    <p>Desconto: {proposta.desconto}%</p>
+                    <p class="slds-text-heading_small">Total: R$ {proposta.total}</p>
+                    <p>{situacao}</p>
+                    <p class="slds-text-body_small">Fontes: {fontes}</p>
+                    <lightning-button class="confirmar slds-m-top_small" variant="brand" label="Confirmar e criar"
+                        onclick={confirmar} disabled={ocupado}></lightning-button>
+                    <lightning-button class="slds-m-left_small" label="Cancelar" onclick={limpar}></lightning-button>
+                </div>
+            </template>
+        </div>
+    </lightning-card>
+</template>

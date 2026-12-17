@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workflow xmlns="http://soap.sforce.com/2006/04/metadata">
+<fieldUpdates><fullName>Orcamento_Marcar_Aprovado</fullName><field>Status__c</field><literalValue>Aprovado</literalValue><name>Orcamento Marcar Aprovado</name><notifyAssignee>false</notifyAssignee><operation>Literal</operation><protected>false</protected></fieldUpdates>
+<fieldUpdates><fullName>Orcamento_Marcar_Rejeitado</fullName><field>Status__c</field><literalValue>Rejeitado</literalValue><name>Orcamento Marcar Rejeitado</name><notifyAssignee>false</notifyAssignee><operation>Literal</operation><protected>false</protected></fieldUpdates>
+</Workflow>

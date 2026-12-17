@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Interesse_do_cliente__c</fullName>
+    <label>Interesse do cliente</label>
+    <type>Picklist</type>
+    <valueSet>
+        <valueSetDefinition>
+            <sorted>false</sorted>
+            <value><fullName>Alto</fullName><default>false</default><label>Alto</label></value>
+            <value><fullName>M&#233;dio</fullName><default>false</default><label>M&#233;dio</label></value>
+            <value><fullName>Baixo</fullName><default>false</default><label>Baixo</label></value>
+        </valueSetDefinition>
+    </valueSet>
+</CustomField>

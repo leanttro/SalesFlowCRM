@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomField xmlns="http://soap.sforce.com/2006/04/metadata">
+<fullName>FontesIA__c</fullName><label>Fontes da IA</label><length>32768</length><visibleLines>5</visibleLines><type>LongTextArea</type>
+</CustomField>
